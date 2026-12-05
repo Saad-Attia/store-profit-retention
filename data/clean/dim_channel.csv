@@ -1,0 +1,5 @@
+channel,channel_order,is_paid,channel_color
+Meta Ads,1,1,#3B82F6
+Google Ads,2,1,#22C55E
+TikTok Ads,3,1,#F97316
+Email/Organic,4,0,#A78BFA

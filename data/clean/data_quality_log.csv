@@ -1,0 +1,16 @@
+step,issue,source_file,rows_affected,action,impact
+1,"Two date formats: 2025 export uses US MM/DD/YYYY, 2023-2024 export uses ISO with timezone",shopify_orders_2025.csv,44717,Parsed each file with its own explicit format; dropped the timezone suffix (all orders are store-local time),Guessing the format would have swapped day and month for every 2025 date with day <= 12
+2,"Staff test orders (QA account, STAFFTEST code, TEST-SKU at $0.01)",shopify_orders_*.csv,36,Removed the orders and their 36 lines,Not real customers or sales
+3,"Voided orders (payment cancelled, never shipped)",shopify_orders_*.csv,537,Removed the orders and their 872 lines,Would overstate sales and first purchases
+4,Duplicate customer records: same email typed with different case or spaces (guest checkout),customers.csv,1383,"Matched on trimmed lower-case email, kept the oldest record, re-pointed 2,171 orders to it","Without this, 1,383 returning customers would count as new customers and lower the repeat rate"
+5,"Channel written 17 different ways in the UTM source (facebook, FB, Meta, adwords, tt_ads...)",shopify_orders_*.csv,82151,"Mapped every label to 4 channels: Meta Ads, Google Ads, TikTok Ads, Email/Organic",Spend and customers can only be matched per channel after this
+6,"Discount codes with different case or extra spaces (welcome30, ' WELCOME30', 'Welcome15 ')",shopify_orders_*.csv,23395,Trimmed and upper-cased; empty code = (none),Each code now groups correctly
+7,Order lines exported twice (10-12 March 2025),shopify_order_lines.csv,559,Removed exact duplicate lines,"$20,053 of sales would have been counted twice"
+8,Products with no unit cost entered,products.csv,3,Filled with list price x the median cost ratio of the same category; flagged cost_imputed = 1,"MOI-01, BUN-02, ACC-06"
+9,Line reconciliation,shopify_order_lines.csv,145256,"146,723 raw - 36 test - 872 voided - 559 duplicates = 145,256 clean lines",Balances exactly
+10,Returns appended to the log twice,returns.csv,260,Kept one row per return_id,"$9,432 of refunds would have been counted twice"
+11,Orders missing from the 3PL shipping invoice,3pl_shipping_costs.csv,180,Imputed the median shipping cost for the same country and number of units; flagged shipping_cost_imputed = 1,"$1,328 of shipping cost added"
+12,"Google Ads cost stored as text ('$1,234.56')",ads_google.csv,1096,"Removed $ and thousands separators, converted to number",
+13,TikTok export uses DD/MM/YYYY dates,ads_tiktok.csv,731,Parsed with an explicit day-first format,
+14,Meta daily export missing 8 days (11-18 Aug 2025),ads_meta.csv,8,"Filled from the Meta monthly invoice: invoice total minus the days we have, split evenly over the missing days; flagged imputed = 1","$6,084 of spend recovered; monthly totals now match the invoice to the cent"
+15,Order reconciliation,shopify_orders_*.csv,88489,"89,062 raw - 36 test - 537 voided = 88,489 clean orders; line and order net sales match ($5,303,701.81)",Balances exactly

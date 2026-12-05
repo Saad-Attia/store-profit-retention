@@ -1,0 +1,37 @@
+sku,product_name,category,list_price,unit_cost
+CLE-01,Gentle Foam Cleanser,Cleansers,26.99,9.58
+CLE-02,Oat Milk Cleanser,Cleansers,27.99,10.52
+CLE-03,Clay Detox Cleanser,Cleansers,19.99,7.96
+CLE-04,Micellar Water,Cleansers,26.99,10.33
+CLE-05,Cleansing Balm,Cleansers,19.99,7.12
+CLE-06,Gel Cleanser,Cleansers,22.99,9.06
+SER-01,Vitamin C Serum,Serums,49.99,17.29
+SER-02,Niacinamide Serum,Serums,45.99,13.71
+SER-03,Retinol Night Serum,Serums,47.99,13.68
+SER-04,Hyaluronic Serum,Serums,54.99,18.18
+SER-05,Peptide Serum,Serums,52.99,16.34
+SER-06,Brightening Drops,Serums,57.99,20.38
+SER-07,Bakuchiol Serum,Serums,53.99,15.96
+MOI-01,Daily Moisturizer,Moisturizers,35.99,
+MOI-02,Barrier Cream,Moisturizers,30.99,11.09
+MOI-03,Gel Moisturizer,Moisturizers,40.99,15.48
+MOI-04,Night Cream,Moisturizers,33.99,11.42
+MOI-05,SPF 30 Day Cream,Moisturizers,36.99,11.96
+MOI-06,Eye Cream,Moisturizers,30.99,10.64
+BOD-01,Body Lotion,Body,18.99,7.85
+BOD-02,Body Wash,Body,20.99,8.95
+BOD-03,Hand Cream,Body,23.99,9.24
+BOD-04,Body Scrub,Body,24.99,10.61
+BOD-05,Body Oil,Body,20.99,8.04
+BOD-06,Foot Balm,Body,23.99,8.9
+BUN-01,Starter Routine Set,Bundles,67.99,24.51
+BUN-02,Glow Set,Bundles,82.99,
+BUN-03,Night Routine Set,Bundles,80.99,32.95
+BUN-04,Travel Kit,Bundles,74.99,29.56
+BUN-05,Barrier Repair Set,Bundles,66.99,24.58
+ACC-01,Bamboo Headband,Accessories,13.99,6.12
+ACC-02,Silicone Brush,Accessories,12.99,5.99
+ACC-03,Cotton Rounds,Accessories,13.99,6.22
+ACC-04,Gua Sha Stone,Accessories,12.99,5.51
+ACC-05,Travel Pouch,Accessories,9.99,4.35
+ACC-06,Jade Roller,Accessories,10.99,
