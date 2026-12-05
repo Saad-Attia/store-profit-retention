@@ -3,7 +3,7 @@
 **Revenue grew 49% in 2025. Profit after marketing grew 2%. This project finds which channels and offers are buying growth at a loss, and what to change.**
 
 `Python` · `SQL (PostgreSQL)` · `Excel` · `Power BI` · `DAX` · **Simulated data**
-
+ 
 > **About the data:** Bramble & Co. is a fictional direct-to-consumer skincare store selling online in the US and Canada (launched January 2023). The dataset is simulated (`python/01_generate_raw_data.py`): 52,232 customers, 88,489 orders and $1.47M of ad spend across Meta, Google and TikTok, from January 2023 to December 2025. It was built to behave like real Shopify and ad-platform exports, including channel CAC that rises with spend, discount codes that change repeat behaviour, returns, shipping costs and 12 kinds of data-quality problems. Every number below is produced by the code in this repository.
 
 ---
