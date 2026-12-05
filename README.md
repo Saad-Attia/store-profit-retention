@@ -58,13 +58,13 @@ Estimates are on the 2025 data and assume the same customers would still convert
 Three Power BI pages (star schema, DAX measures, cohort matrix, LTV curves, SVG status pills). The full build guide, with every measure, visual position and the values each measure must show, is in [`docs/POWER_BI_BUILD_GUIDE.md`](docs/POWER_BI_BUILD_GUIDE.md). The design mockups the build started from are in [`docs/mockups/`](docs/mockups/).
 
 **1. Overview**: revenue vs profit after marketing, profit by channel, new vs returning customers, management attention list.
-![Overview](docs/dashboard/1_overview.png)
+![Overview](docs/mockups/page1_overview.png)
 
 **2. Channels**: CAC, LTV 3/6/12 months, LTV:CAC and payback per channel; CAC trend; LTV curves against CAC.
-![Channels](docs/dashboard/2_channels.png)
+![Channels](docs/mockups/page2_channels.png)
 
 **3. Retention**: cohort matrix, retention curve by channel, repeat rate by first-order discount code.
-![Retention](docs/dashboard/3_retention.png)
+![Retention](docs/mockups/page3_retention.png)
 
 ## Excel workbook
 
